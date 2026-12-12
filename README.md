@@ -2,6 +2,7 @@
 # Deliverable 4: User Interface Design
  
 **Course:** C-SW312 Introduction to Software Engineering, Fall 2026
+
 **Case study:** Nile Pictures Studio, Film Production Scheduling System ("Shot Flow")
 
  
