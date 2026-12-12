@@ -3,7 +3,7 @@
  
 **Course:** C-SW312 Introduction to Software Engineering, Fall 2026
 **Case study:** Nile Pictures Studio, Film Production Scheduling System ("Shot Flow")
-**Deadline:** 13 December 2026, 11:59 PM
+
  
 This folder holds our Deliverable 4 work. Deliverable 3 modeled how the system works behind the scenes. Deliverable 4 designs what the user sees and clicks: the screens, a storyboard for each use case, one shared menu, and one shared style guide. Nothing new is coded. We picked five core use cases from our Deliverable 3 analysis, and every screen traces back to a use case and its SSD.
  
