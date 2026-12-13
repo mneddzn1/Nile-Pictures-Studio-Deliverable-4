@@ -25,7 +25,8 @@ Sami also owns the menu design, and Mostafa owns the Design-Skill MD file, GitHu
 | File | What it is |
 |---|---|
 | `Design_Style_Guide(new version).md` | Colors, fonts, spacing, components and contrast rules that every screen follows, so the final design should allign perfectly |
-| `D4_Technical_Report.pdf` | The consolidated report: UI identification, menu categorization table and menu design, 5 storyboards, all screens and UI/UX notes |
+| `FINAL_REPORT_D4 (final).docx` | The consolidated report: UI identification, menu categorization table and menu design, 5 storyboards, all screens and UI/UX notes |
+| `Jira_Screenshots` | The Jira workload distrubution screenshots that show what each member has done and the current work progress |
  
 The editable source for every screen, storyboard and the menu design is the shared Figma file linked below.
  
